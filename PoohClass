@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ms. H’s Hundred Acre Classroom</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background-color: #fffaf2;
+      color: #4a3c2a;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #fce6a4;
+      text-align: center;
+      padding: 2rem 1rem;
+      border-bottom: 5px solid #f4c542;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #9b6b43;
+    }
+    header p {
+      font-size: 1.2rem;
+      color: #6a5636;
+    }
+    nav {
+      background-color: #fdf3d3;
+      text-align: center;
+      padding: 0.8rem;
+    }
+    nav a {
+      margin: 0 1rem;
+      text-decoration: none;
+      color: #7a5b30;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #b87d2d;
+    }
+    section {
+      padding: 2rem;
+      max-width: 900px;
+      margin: auto;
+      background-color: #fffdf8;
+      border-radius: 15px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      margin-top: 2rem;
+    }
+    h2 {
+      color: #b87d2d;
+      border-bottom: 2px solid #f4c542;
+      padding-bottom: 0.5rem;
+    }
+    .photo-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    .photo-gallery img {
+      width: 100%;
+      border-radius: 10px;
+      border: 3px solid #fce6a4;
+      object-fit: cover;
+      height: 180px;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #fce6a4;
+      color: #7a5b30;
+      margin-top: 2rem;
+      border-top: 3px solid #f4c542;
+    }
+    .resource-list ul {
+      list-style-type: none;
+      padding: 0;
+    }
+    .resource-list li {
+      background: #fdf3d3;
+      margin: 0.5rem 0;
+      padding: 0.7rem;
+      border-radius: 10px;
+    }
+    .resource-list a {
+      color: #7a5b30;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .resource-list a:hover {
+      color: #b87d2d;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ms. H’s Hundred Acre Classroom 🐻🍯</h1>
+    <p>“Sometimes the smallest things take up the most room in your heart.” – Winnie the Pooh</p>
+  </header>
+
+  <nav>
+    <a href="#intro">Home</a>
+    <a href="#newsletter">Newsletter</a>
+    <a href="#photos">Classroom Photos</a>
+    <a href="#resources">Resources</a>
+  </nav>
+
+  <section id="intro">
+    <h2>🌸 Welcome!</h2>
+    <p>Hello families! Welcome to <strong>Ms. H’s Kindergarten Classroom</strong>—a cozy, caring space inspired by Winnie the Pooh and his friends in the Hundred Acre Wood. Our class is full of laughter, learning, and love. Here, children grow curious minds, kind hearts, and lasting friendships.</p>
+    <p>Use this website to stay up-to-date on our classroom adventures, monthly newsletters, resources, and photos. I’m so happy to share our journey with you!</p>
+  </section>
+
+  <section id="newsletter">
+    <h2>🍂 October Newsletter – “Falling into Learning”</h2>
+    <p><strong>Literacy:</strong> We’re exploring storytelling using <em>Pooh’s Adventures</em> as inspiration!</p>
+    <p><strong>Math:</strong> Discovering patterns using autumn leaves and forest treasures.</p>
+    <p><strong>Science:</strong> Investigating why leaves change color and fall to the ground.</p>
+    <p><strong>Reminders:</strong></p>
+    <ul>
+      <li>📸 Picture Day – October 25</li>
+      <li>📝 No School – October 28 (Teacher Workday)</li>
+      <li>💌 Check your child’s Friday folder for important notes!</li>
+    </ul>
+  </section>
+
+  <section id="photos">
+    <h2>📷 Classroom Photos</h2>
+    <p>Take a peek into our Hundred Acre Classroom! (More photos coming soon!)</p>
+    <div class="photo-gallery">
+      <!-- Replace the # with your own image file or link -->
+      <img src="#" alt="Reading Corner - add photo here" />
+      <img src="#" alt="Art Center - add photo here" />
+      <img src="#" alt="Outdoor Play - add photo here" />
+      <img src="#" alt="Class Project - add photo here" />
+    </div>
+  </section>
+
+  <section id="resources" class="resource-list">
+    <h2>🌼 Family Resources</h2>
+    <ul>
+      <li><a href="https://www.storylineonline.net/" target="_blank">Storyline Online</a> – Celebrities read beloved children’s books aloud.</li>
+      <li><a href="https://www.getepic.com/" target="_blank">Epic!</a> – Free digital library for kids.</li>
+      <li><a href="https://pbskids.org/games/reading/" target="_blank">PBS Kids Reading Games</a></li>
+      <li><a href="https://learn.khanacademy.org/khan-academy-kids/" target="_blank">Khan Academy Kids</a></li>
+      <li><a href="https://www.coolmath4kids.com/" target="_blank">Cool Math 4 Kids</a></li>
+    </ul>
+    <p><strong>Family Activity Ideas:</strong></p>
+    <ul>
+      <li>🧸 Create a “gratitude jar” like Pooh’s honey pot!</li>
+      <li>🌳 Take a nature walk and count how many shades of green you see.</li>
+      <li>📖 Host a family reading night each week.</li>
+    </ul>
+    <p><strong>Contact:</strong> Ms. H | 📧 <a href="mailto:msh@classroom.edu">msh@classroom.edu</a></p>
+  </section>
+
+  <footer>
+    <p>💛 “Think, think, think…” – Winnie the Pooh</p>
+    <p>© 2025 Ms. H’s Kindergarten Classroom</p>
+  </footer>
+
+</body>
+</html>
